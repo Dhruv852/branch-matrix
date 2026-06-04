@@ -1,0 +1,21 @@
+{
+  "name": "matrix-node",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dhruv852/branch-matrix.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Dhruv852/branch-matrix/issues"
+  },
+  "homepage": "https://github.com/Dhruv852/branch-matrix#readme"
+}
